@@ -85,7 +85,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Create a new project.
 
         Args:
-            workspace_slug: The workspace slug identifier
             name: Project name
             identifier: Project identifier (e.g., "MP" for "My Project")
             description: Project description
@@ -146,7 +145,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Retrieve a project by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
 
         Returns:
@@ -186,7 +184,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Update a project by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             name: Project name
             description: Project description
@@ -259,7 +256,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Delete a project by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
         """
         client, workspace_slug = get_plane_client_context()
@@ -289,7 +285,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Get work log summary for a project.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
 
         Returns:
@@ -359,7 +354,6 @@ def register_project_tools(mcp: FastMCP) -> None:
         Update features of a project.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             modules: Enable/disable modules feature
             cycles: Enable/disable cycles feature

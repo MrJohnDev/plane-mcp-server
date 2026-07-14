@@ -82,7 +82,6 @@ def register_cycle_tools(mcp: FastMCP) -> None:
         Create a new cycle.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             name: Cycle name
             owned_by: UUID of the user who owns the cycle
@@ -118,7 +117,6 @@ def register_cycle_tools(mcp: FastMCP) -> None:
         Retrieve a cycle by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             cycle_id: UUID of the cycle
 
@@ -145,7 +143,6 @@ def register_cycle_tools(mcp: FastMCP) -> None:
         Update a cycle by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             cycle_id: UUID of the cycle
             name: Cycle name
@@ -181,7 +178,6 @@ def register_cycle_tools(mcp: FastMCP) -> None:
         Delete a cycle by ID.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             cycle_id: UUID of the cycle
         """
@@ -301,7 +297,6 @@ def register_cycle_tools(mcp: FastMCP) -> None:
         Transfer work items from one cycle to another.
 
         Args:
-            workspace_slug: The workspace slug identifier
             project_id: UUID of the project
             cycle_id: UUID of the source cycle
             new_cycle_id: UUID of the target cycle to transfer issues to
